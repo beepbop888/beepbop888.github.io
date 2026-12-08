@@ -7733,14 +7733,16 @@ UX:function UX(a,b){this.a=a
 this.b=b},
 a58:function a58(){},
 ajg:function ajg(){},
-b0T(a,b,c){var s,r,q,p,o,n,m,l=b.length
-if(l===0)return 0
+b0T(a,b,c){var s,r,q,p,o,n,m,l,k=b.length
+if(k===0)return 0
 s=a.f
-r=new A.aAb(B.b.i4(s,new A.aAc())&&B.b.i4(s,new A.aAd()),a,l)
-for(q=0,p=0,o=0,n=1;n<1e5;++n){o+=b[B.e.ag(n-1,l)]
+r=new A.aAb(B.b.i4(s,new A.aAc())&&B.b.i4(s,new A.aAd()),a,k)
+for(q=0,p=null,o=0,n=1;n<1e5;++n){o+=b[B.e.ag(n-1,k)]
 s=o-c
 m=Math.abs(s)
-if(r.$1(n)&&m<=p){p=m
+if(r.$1(n))l=p==null||m<=p
+else l=!1
+if(l){p=m
 q=n}if(s>B.b.l0(b,0,new A.aAe())&&q>0)break}return q},
 aA_(a){var s,r,q,p,o=A.a([],t.Vh)
 for(s=a.length,r=0;r<s;++r){q=a[r]
